@@ -2,7 +2,7 @@ import type { NextPage } from "next";
 import Head from "next/head";
 import { useState, useEffect } from "react";
 
-const EXAMPLE_REPO = "vercel/next.js";
+const EXAMPLE_REPO = "orbbec/OrbbecSDK_ROS2";
 
 const Home: NextPage = () => {
   const [repo, setRepo] = useState(EXAMPLE_REPO);
